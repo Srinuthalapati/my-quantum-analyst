@@ -36,7 +36,7 @@ This is a personal research assistant, not a fiduciary or registered investment 
 ## Quick start
 
 ```bash
-cd /Users/srinuthalapati/Documents/Codex/2026-04-18-can-you-help-me-build-a
+cd /Users/srinuthalapati/Documents/Codex/my-quantum-analyst
 python3 -m venv .venv
 source .venv/bin/activate
 ./quantum-analyst init
