@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "name": "Quantum Computing Research Universe",
+    "currency": "USD",
+    "notes": "Editable watchlist covering pure-play and enabling-platform names. Tags are intentionally conservative and should be reviewed by the user."
+  },
+  "symbols": [
+    {
+      "ticker": "IONQ",
+      "category": "pure_play_quantum"
+    },
+    {
+      "ticker": "RGTI",
+      "category": "pure_play_quantum"
+    },
+    {
+      "ticker": "QBTS",
+      "category": "pure_play_quantum"
+    },
+    {
+      "ticker": "QUBT",
+      "category": "pure_play_quantum"
+    },
+    {
+      "ticker": "IBM",
+      "category": "platform_enabler"
+    },
+    {
+      "ticker": "HON",
+      "category": "industrial_enabler"
+    },
+    {
+      "ticker": "GOOGL",
+      "category": "cloud_enabler"
+    },
+    {
+      "ticker": "MSFT",
+      "category": "cloud_enabler"
+    },
+    {
+      "ticker": "AMZN",
+      "category": "cloud_enabler"
+    },
+    {
+      "ticker": "NVDA",
+      "category": "compute_enabler"
+    }
+  ]
+}
